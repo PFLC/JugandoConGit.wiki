@@ -9,7 +9,7 @@
 | 1    | Sistemas operativos  | Figueroa, Alcantara, Enriquez, Enriquez Fita   | 😴         | 😴      | 😴           |
 | 2    | 😴  | 😴         | 😴      | 😴           |
 | 3    | Malware  |Nava Hernandez, Nieto Gutierrez, Balcazar Gracia, Perez Quiroz          | https://github.com/PFLC/JugandoConGit/wiki/Malware      | 😴           |
-| 4    | 😴  | 😴         | 😴      | 😴           |
+| 4    |Sistemas Informaticos | 😴         | 😴      | 😴           |
 | 5    |Tipos de Virus  | -Sandy Rivas Medina   -Mojica Vidal Jonathan   -Mora Espinosa Michelle  |      | 😴           |
 | 6    | 😴  | 😴         | 😴      | 😴           |
 | 7    | Bitcoin | Iván Lorenzana, Ricardo Torres, Paul Rivera, Alfonso del Toro      |    https://github.com/PFLC/JugandoConGit/wiki/BItcoin   | 😴           |
