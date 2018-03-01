@@ -12,11 +12,11 @@
 | 3    | Malware  |Nava Hernandez, Nieto Gutierrez, Balcazar Gracia, Perez Quiroz          | https://github.com/PFLC/JugandoConGit/wiki/Malware      | 😴           |
 | 4    |Sistemas Informaticos |-Ramirez Flores Abril -Ibarra Saucedo Karla        | 😴      | 😴           |
 | 5    |Tipos de Virus  | -Sandy Rivas Medina   -Mojica Vidal Jonathan   -Mora Espinosa Michelle  | (https://github.com/PFLC/JugandoConGit/wiki/Tipos-de-Virus)        |           |
-| 6    | 😴  |OscarVega -KefrenEsparza -MaxGonzalez -DanielGarcia        | https://github.com/PFLC/JugandoConGit.wiki.git   | 😴           |
+| 6    | Criptomoneda |OscarVega -KefrenEsparza -MaxGonzalez -DanielGarcia        | https://github.com/PFLC/JugandoConGit.wiki.git   | 😴           |
 | 7    | Bitcoin | Iván Lorenzana, Ricardo Torres, Paul Rivera, Alfonso del Toro      |    https://github.com/PFLC/JugandoConGit/wiki/BItcoin   | 😴           |
 | 8    | Hackers  | Hernandez Valenzuela, Moldrano Arceo, Moreno Lopez, Serna Piña         | https://github.com/PFLC/JugandoConGit/wiki/Hackers      | 😴           |
 | 9    | 😴  | 😴         | 😴      | 😴           |
-| 10    | 😴  | 😴         | 😴      | 😴           |https://github.com/PFLC/JugandoConGit/wiki/BItcoin
+| 10    | Bitcoin  | Perez Muñoz, Rios Navarrete, Peraza Rodriguez, Barajas Castellano       | 😴      | 😴           |
 | 11    | 😴  | 😴         | 😴      | 😴           |
 | 12   |  Dispositivos de entrada y salida  |- Maria Eugenia Bartolini Paredes - Cinthia Salgado Garcia - Yeizmin Cansino Garcia - Exxon Gonzalez Valenzuela         |    https://github.com/PFLC/JugandoConGit/wiki/Dispositivos-de-entrada-y-salida  |          |
 | 13    | 😴  | 😴         | 😴      | 😴           |
