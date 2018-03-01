@@ -10,7 +10,7 @@
 | 2    | Lenguajes de programación  | Arturo Martinez Gonzalez, Ricardo Laurean Martinez, Ricardo Valadez Leal
   | https://github.com/PFLC/JugandoConGit/wiki/Lenguajes-de-programaci%C3%B3n.   | 😴           |
 | 3    | Malware  |Nava Hernandez, Nieto Gutierrez, Balcazar Gracia, Perez Quiroz          | https://github.com/PFLC/JugandoConGit/wiki/Malware      | 😴           |
-| 4    |Sistemas Informaticos |-Ramirez Flores Abril -Ibarra Saucedo Karla        | 😴      | 😴           |
+| 4    |Sistemas Informaticos |-Ramirez Flores Abril -Ibarra Saucedo Karla  -Gomez Venegas Fernanda      | 😴      | 😴           |
 | 5    |Tipos de Virus  | -Sandy Rivas Medina   -Mojica Vidal Jonathan   -Mora Espinosa Michelle  | (https://github.com/PFLC/JugandoConGit/wiki/Tipos-de-Virus)        |           |
 | 6    | Criptomoneda |OscarVega -KefrenEsparza -MaxGonzalez -DanielGarcia        | https://github.com/PFLC/JugandoConGit.wiki.git   | 😴           |
 | 7    | Bitcoin | Iván Lorenzana, Ricardo Torres, Paul Rivera, Alfonso del Toro      |    https://github.com/PFLC/JugandoConGit/wiki/BItcoin   | 😴           |
