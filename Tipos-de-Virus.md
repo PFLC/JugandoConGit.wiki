@@ -87,6 +87,25 @@ Tienen como objetivo sobrecargar el flujo de la información o el sistema o plat
 
 Estos virus cambian simplemente el enlace de los accesos directos de los programas que infectan para que resulte imposible acceder a éstos programas.
 
+#Medidas básicas para la prevención del ataque de Virus
 
+1. Tener un antivirus instalado y actualizado.
+2. Mantener actualizado tu sistema operativo y tus programas. No usar software no oficial.
+3. Desconfía, por sistema, de los mensajes no conocidos que llegan por correo electrónico. Si tienen prisa, te adulan, te regalan, te amenazan, etc.
+4. Revisar siempre el remitente.
+5. No hacer clic sobre nada (enlace, dirección de correo, enlace, imagen, etc.) Antes de eso, pasar el ratón sobre él para ver a qué página dirige y si el lugar es legítimo
+6. Desconfiar de las URL acortadas (estilo bit.ly y similares). Si un
+enlace de pide algún tipo de datos, desconfiar.
+7. Antes de meter tus datos en una web, comprobar que ésta comienza por
+https://. Es una Web segura
+8. No dar tus datos reales, email, teléfono, dirección en cualquier
+lugar. Hacerlo sólo en aquellos en los que confíes.
+9. Al descargar un fichero no hacer clic en “habilitar contenido” salvo
+que confíes en la fuente de la que procede. Si al descargar un archivo te
+solicita permiso para habilitar el contenido, no te fíes, podría iniciarse
+la descarga del malware.
+10. Ante la menor sospecha, borra el mensaje o cuelga la llamada. Esto
+es extensivo a correos, páginas web, mensajes SMS, WhatsApp
+En cualquier sitio o lugar, no te fíes, y menos en el trabajo, aunque quien te envíe algo sea tu jefe o tu mejor cliente.
 
 
