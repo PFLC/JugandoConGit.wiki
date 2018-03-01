@@ -108,4 +108,16 @@ la descarga del malware.
 es extensivo a correos, páginas web, mensajes SMS, WhatsApp
 En cualquier sitio o lugar, no te fíes, y menos en el trabajo, aunque quien te envíe algo sea tu jefe o tu mejor cliente.
 
+## Los diez proveedores de antivirus más destacados son:
+AVAST
+Microsoft
+ESET
+Symantec
+Avira
+AVG
+Kapersky
+McAfee
+Trend Micro
+Panda
+
 
