@@ -11,3 +11,6 @@ En los sistemas de criptomonedas, se garantiza la seguridad, integridad y equili
 Aunque es cierto que su validez como método de pago es fundamental para su valor, las criptomonedas habitualmente se parecen más a materias primas como el oro que al mercado de forex. 
 
 ---------------------------------------------![enter image description here](https://bitconianos.com/wp-content/uploads/2016/10/mejores-criptomonedas-mercado.gif)-------------------------------------------
+### Conclusión
+El mercado de las criptomonedas es muy volátil y difícil de manejar ya que puedes perder o ganar mucho dinero.
+basándome en unas palabras dichas por economistas "Si no estas dispuesto acción por 10 años no la tengas por 10 minutos".
