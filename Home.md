@@ -2,7 +2,7 @@
 
 ## Hoy platica con la mesa de trabajo, recuerda que los equipos cambiar cada dia no son permanentes.
 
-## En la siguiente tabla, favor de tomar un tema de internet y elabora una pagina Wiki, para ejercitar el Markdown.
+## En la siguiente tabla, favor de tomar un tema de internet y elabora una página Wiki, para ejercitar el Markdown.
 
 | Mesa | Tema Wiki     | Integrantes | URL Wiki | Calificación |
 |------|---------------|-------------|----------|--------------|
