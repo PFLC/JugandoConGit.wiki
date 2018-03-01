@@ -12,7 +12,7 @@
 | 4    | 😴  | 😴         | 😴      | 😴           |
 | 5    |Tipos de Virus  | -Sandy Rivas Medina   -Mojica Vidal Jonathan   -Mora Espinosa Michelle  |      | 😴           |
 | 6    | 😴  | 😴         | 😴      | 😴           |
-| 7    | Bitcoin | Iván Lorenzana, Ricardo Torres, Paul Rivera, Alfonso del Toro      | 😴      | 😴           |
+| 7    | Bitcoin | Iván Lorenzana, Ricardo Torres, Paul Rivera, Alfonso del Toro      |    https://github.com/PFLC/JugandoConGit/wiki/BItcoin   | 😴           |
 | 8    | 😴  | 😴         | 😴      | 😴           |
 | 9    | 😴  | 😴         | 😴      | 😴           |
 | 10    | 😴  | 😴         | 😴      | 😴           |
