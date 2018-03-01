@@ -5,3 +5,7 @@ Bitcoin es una moneda, como el euro o el dólar estadounidense, que sirve para i
 ## ¿Quien lo creo?
 
 Se trata de Craig Steven Wright, identificado ya en diciembre de 2015, y que confirma que es quien se escondía tras el nombre japonés de Satoshi Nakamoto. Craig Steven Wright, un empresario australiano de 44 años, ha confesado ser el creador del bitcoin, la moneda virtual más extendida del mundo
+
+## ¿El Bitcoin tiene algun tipo de control de unidades?
+
+La moneda virtual usa la criptografía para controlar su creación. El sistema está programado para generar un número fijo de bitcoins por unidad de tiempo a través de unos ordenadores llamados miners. Actualmente, ese número está fijado en 25 bitcoins cada diez minutos, aunque está programado de forma que se reduzca a la mitad cada 4 años. Así, a partir de 2017, se emitirán 12,55 bitcoins cada diez minutos. La producción continuará hasta el año 2140, cuando se alcance el tope de 21 millones de unidades en circulación.
