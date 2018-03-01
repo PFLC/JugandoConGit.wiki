@@ -17,7 +17,7 @@
 | 8    | Hackers  | Hernandez Valenzuela, Moldrano Arceo, Moreno Lopez, Serna Piña         | https://github.com/PFLC/JugandoConGit/wiki/Hackers      | 😴           |
 | 9    | Clickbait  | Osvaldo Orozco, Luis Rios, Victor Leyva         | https://github.com/PFLC/JugandoConGit/wiki/ClickBait      | 😴           |
 | 10    | Bitcoin  | Perez Muñoz, Rios Navarrete, Peraza Rodriguez, Barajas Castellano       | https://github.com/PFLC/JugandoConGit/wiki/BItcoin      | 😴           |
-| 11    | Componentes internos de una computadora  | Ruvalcaba Topete, Salgado Angulo, Ortiz Lopez, Ramirez Sanchez       |       | 😴           |
+| 11    | Estructura Interna de la computadora  | Ruvalcaba Topete, Salgado Angulo, Ortiz Lopez, Ramirez Sanchez       |   https://github.com/PFLC/JugandoConGit/wiki/Estructura-interna-de-una-computadora    | 😴           |
 | 12   |  Dispositivos de entrada y salida  |- Maria Eugenia Bartolini Paredes - Cinthia Salgado Garcia - Yeizmin Cansino Garcia - Exxon Gonzalez Valenzuela         |    https://github.com/PFLC/JugandoConGit/wiki/Dispositivos-de-entrada-y-salida  |          |
 | 13    | 😴  | 😴         | 😴      | 😴           |
 
