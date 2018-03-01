@@ -109,15 +109,16 @@ es extensivo a correos, páginas web, mensajes SMS, WhatsApp
 En cualquier sitio o lugar, no te fíes, y menos en el trabajo, aunque quien te envíe algo sea tu jefe o tu mejor cliente.
 
 ## Los diez proveedores de antivirus más destacados son:
-AVAST
-Microsoft
-ESET
-Symantec
-Avira
-AVG
-Kapersky
-McAfee
-Trend Micro
-Panda
+-AVAST
+-Microsoft
+-ESET
+-Symantec
+-Avira
+-AVG
+-Kapersky
+-McAfee
+-Trend Micro
+-Panda
+En este estudio se concreta que AVAST sigue siendo el favorito por los usuarios en la clasificación mundial aunque el antivirus Microsoft Security Essentials va tomando puestos en el mercado norteamericano. Entre los diez principales también destacan ESET, AVG, Kapersky y Panda.
 
 
