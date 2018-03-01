@@ -19,7 +19,8 @@
 | 10    | Bitcoin  | Perez Muñoz, Rios Navarrete, Peraza Rodriguez, Barajas Castellano       | 😴      | 😴           |
 | 11    | 😴  | 😴         | 😴      | 😴           |
 | 12   |  Dispositivos de entrada y salida  |- Maria Eugenia Bartolini Paredes - Cinthia Salgado Garcia - Yeizmin Cansino Garcia - Exxon Gonzalez Valenzuela         |    https://github.com/PFLC/JugandoConGit/wiki/Dispositivos-de-entrada-y-salida  |          |
-| 13    | 😴  | 😴         | 😴      | 😴           |
+| 13    | Sistemas Operativos para pc | Soto Luna Marcos, Romero Ramirez Ivan, Ayala Lopez Fabian, Cardenas Chavez Sergio         | 😴      | 😴           |
+
 
 
 ## Gracias por su valioso tiempo.
