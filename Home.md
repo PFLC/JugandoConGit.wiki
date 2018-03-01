@@ -10,7 +10,7 @@
 | 2    | 😴  | 😴         | 😴      | 😴           |
 | 3    | Malware  |          | 😴      | 😴           |
 | 4    | 😴  | 😴         | 😴      | 😴           |
-| 5    |Tipos de Virus  | -Sandy Rivas Medina -Mojica Vidal Jonathan -Mora Espinoza Michelle  | https://tiposde.eu/tipos-virus-informaticos/      | 😴           |
+| 5    |Tipos de Virus  | -Sandy Rivas Medina   -Mojica Vidal Jonathan   -Mora Espinoza Michelle  |      | 😴           |
 | 6    | 😴  | 😴         | 😴      | 😴           |
 | 7    | 😴  | 😴         | 😴      | 😴           |
 | 8    | 😴  | 😴         | 😴      | 😴           |
