@@ -19,7 +19,7 @@
 | 10    | Bitcoin  | Perez Muñoz, Rios Navarrete, Peraza Rodriguez, Barajas Castellano       | https://github.com/PFLC/JugandoConGit/wiki/BItcoin      | 😴           |
 | 11    | Estructura Interna de la computadora  | Ruvalcaba Topete, Salgado Angulo, Ortiz Lopez, Ramirez Sanchez       |   https://github.com/PFLC/JugandoConGit/wiki/Estructura-interna-de-una-computadora    | 😴           |
 | 12   |  Dispositivos de entrada y salida  |- Maria Eugenia Bartolini Paredes - Cinthia Salgado Garcia - Yeizmin Cansino Garcia - Exxon Gonzalez Valenzuela         |    https://github.com/PFLC/JugandoConGit/wiki/Dispositivos-de-entrada-y-salida  |          |
-| 13    | 😴  | 😴         | 😴      | 😴           |
+| 13    | Sistemas Operativos para PC  | Soto Luna Marcos, Romero Ivan, Fabian Ayala, Cardenas Chavez Sergio         | https://github.com/PFLC/JugandoConGit/wiki/sistemas-operativos-para-pc      | 😴           |
 
 
 ## Gracias por su valioso tiempo.
