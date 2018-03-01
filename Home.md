@@ -6,7 +6,7 @@
 
 | Mesa | Tema Wiki     | Integrantes | URL Wiki | Calificación |
 |------|---------------|-------------|----------|--------------|
-| 1    | 😴  | 😴         | 😴      | 😴           |
+| 1    | Sistemas operativos  | Figueroa, Alcantara, Enriquez, Enriquez Fita   | 😴         | 😴      | 😴           |
 | 2    | 😴  | 😴         | 😴      | 😴           |
 | 3    | Malware  |Nava Hernandez, Nieto Gutierrez, Balcazar Gracia, Perez Quiroz          | https://github.com/PFLC/JugandoConGit/wiki/Malware      | 😴           |
 | 4    | 😴  | 😴         | 😴      | 😴           |
