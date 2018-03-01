@@ -119,6 +119,8 @@ En cualquier sitio o lugar, no te fíes, y menos en el trabajo, aunque quien te 
 -McAfee
 -Trend Micro
 -Panda
+
 En este estudio se concreta que AVAST sigue siendo el favorito por los usuarios en la clasificación mundial aunque el antivirus Microsoft Security Essentials va tomando puestos en el mercado norteamericano. Entre los diez principales también destacan ESET, AVG, Kapersky y Panda.
+
 En este mismo trabajo de campo se concretó que los usuarios de Android no utilizan ningún programa de protección antivirus en sus dispositivos, ya sea por desconocimiento o confianza en el sistema operativo. Sólo el pasado año Google recibió millones de quejas en las que usuarios afectados denunciaban una multitud de aplicaciones contenían malware, lo cual puso en duda la seguridad y los filtros instaurados en Android.
 
