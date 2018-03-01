@@ -6,6 +6,6 @@ Según la definición teórica, como lenguaje se entiende a un sistema de comuni
 Lenguaje de programación
 Con estas nociones en claro, podemos afirmar que un lenguaje de programación es aquella estructura que, con una cierta base sintáctica y semántica, imparte distintas instrucciones a un programa de computadora.
 
-##Lenguajes mas comunes##
-#1.#
+## Lenguajes mas comunes ##
+# 1. #
 
