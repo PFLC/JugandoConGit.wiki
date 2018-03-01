@@ -7,5 +7,8 @@ Una de las novedades que ha incluido Apple en sus últimos dispositivos, es la a
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 ## Windows
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=W7c6eXHzPes
+" target="_blank"><img src="http://img.youtube.com/vi/W7c6eXHzPes/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 ## Android
 ## Linux
