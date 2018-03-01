@@ -6,7 +6,7 @@
 
 | Mesa | Tema Wiki     | Integrantes | URL Wiki | Calificación |
 |------|---------------|-------------|----------|--------------|
-| 1    | Sistemas operativos  | Figueroa, Alcantara, Enriquez, Enriquez Fitta   | 😴         | 😴      | 😴           |
+| 1    | Sistemas operativos  | Figueroa, Alcantara, Enriquez, Enriquez Fitta   | https://github.com/PFLC/JugandoConGit/wiki/Sistemas-operativos         | 😴      | 😴           |
 | 2    | Lenguajes de programación  | Arturo Martinez Gonzalez, Ricardo Laurean Martinez, Ricardo Valadez Leal
   | https://github.com/PFLC/JugandoConGit/wiki/Lenguajes-de-programaci%C3%B3n.   | 😴           |
 | 3    | Malware  |Nava Hernandez, Nieto Gutierrez, Balcazar Gracia, Perez Quiroz          | https://github.com/PFLC/JugandoConGit/wiki/Malware      | 😴           |
