@@ -1,1 +1,2 @@
-Mesa 8
+El clickbait, que ha sido traducido al español como "ciberanzuelo", "cibercebo", "cebo de clics" o "anzuelo de clics", es un neologismo en inglés usado de forma peyorativa para describir a los contenidos en Internet que apuntan a generar ingresos publicitarios, especialmente a expensas de la calidad o exactitud de éstos, dependiendo de titulares sensacionalistas para atraer mayor proporción de clics y fomentar el envío de dicho material a través de las redes sociales. Los titulares clickbait típicamente apuntan a explotar la "brecha de curiosidad", proporcionando la información suficiente para provocar curiosidad al lector, pero no para satisfacer su curiosidad sin hacer clic en el contenido enlazado.
+
