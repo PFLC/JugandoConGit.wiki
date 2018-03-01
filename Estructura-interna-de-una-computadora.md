@@ -4,4 +4,7 @@
     El progreso  de la microelectrónica y de la  computación  ha favorecido el desarrollo de las telecomunicaciones y una progresiva integración  de ambas: digitalización, servicios de banda ancha, redes inalámbricas terrestres o vía satélite y redes de fibra óptica que trasmiten sonidos, imágenes y datos a velocidades entre 10 y 100 veces superiores a las que se logran en los tendidos de hilo de cobre.
 
     Las redes de computadoras empezaron a proliferar y luego se planteó el problema  de la comunicación entre  ellas, hasta dar origen a una <<red de redes>> a escala  mundial (Internet).
-https://sites.google.com/site/lacomputadorauninvento/_/rsrc/1398791929661/home/images.jpg?height=189&width=320
+![](https://sites.google.com/site/lacomputadorauninvento/_/rsrc/1398791929661/home/images.jpg?height=189&width=320)
+
+
+
