@@ -2,6 +2,11 @@
 ## ¿Qué es Bitcoin?
 Bitcoin es una moneda, como el euro o el dólar estadounidense, que sirve para intercambiar bienes y servicios. Sin embargo, a diferencia de otras monedas, Bitcoin es una divisa electrónica que presenta novedosas características y destaca por su eficiencia, seguridad y facilidad de intercambio. Su mayor diferencia frente al resto de monedas, se trata de una moneda descentralizada, por lo que nadie la controla. Bitcoin no tiene un emisor central como los dólares o los euros, la criptomoneda es producida por las personas y empresas de alrededor del mundo dedicando gran cantidad de recursos a la minería.
 ![](https://s2.eestatic.com/2018/01/31/omicrono/Omicrono_281486187_63119123_1024x576.jpg)
+
+##¿como funciona?
+ 
+Para hacer uso de esta moneda virtual necesitaremos descargarnos un software en el ordenador o nuestro móvil que hará las veces de un “monedero” virtual y que generará una dirección bitcoin, que se podrá usar para enviar y recibir dinero de otros usuarios. Además, el envío de bitcoins es instantáneo y toda operación puede ser monitorizada en tiempo real. Las transacciones con esta moneda implican una transferencia de valor entre dos direcciones bitcoin, públicas aunque anónimas. Para garantizar la seguridad, las transacciones son aseguradas utilizando una serie de criptografías de llaves, ya que cada cuenta dispone de una llave pública y otra privada.
+
 ## ¿Quien lo creo?
 
 Se trata de Craig Steven Wright, identificado ya en diciembre de 2015, y que confirma que es quien se escondía tras el nombre japonés de Satoshi Nakamoto. Craig Steven Wright, un empresario australiano de 44 años, ha confesado ser el creador del bitcoin, la moneda virtual más extendida del mundo
