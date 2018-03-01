@@ -87,7 +87,7 @@ Tienen como objetivo sobrecargar el flujo de la información o el sistema o plat
 
 Estos virus cambian simplemente el enlace de los accesos directos de los programas que infectan para que resulte imposible acceder a éstos programas.
 
-#Medidas básicas para la prevención del ataque de Virus
+## Medidas básicas para la prevención del ataque de Virus
 
 1. Tener un antivirus instalado y actualizado.
 2. Mantener actualizado tu sistema operativo y tus programas. No usar software no oficial.
