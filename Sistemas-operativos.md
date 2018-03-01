@@ -18,19 +18,20 @@ Android es un sistema operativo inicialmente pensado para dispositivos móviles,
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 ## Linux
 Linux es un sistema operativo libre, lo que significa que es de código abierto lo que permite que cada usuario pueda aportar mejoras características modificando sus Kernel y adaptarlo a las necesidades de sus ordenador lo que lo hace tener una mayor flexibilidad y capacidad. A diferencia de Windows en Linux cualquier usuario puede modificar su código y distribuirlo por todo el mundo de forma gratuita.
+
 Características:
--Multitarea
--Multiusuario
--Multiplataforma
--Multiprocesador
+Multitarea.
+Multiusuario.
+Multiplataforma.
+Multiprocesador.
 
 El creador de este sistema operativo es un joven finlandés llamado Linus Torvalds, quién terminó de ensamblarlo en 1991.
 
 Ventajas de Linux:
--El código de los programas es libre.
--La PC utiliza mejor sus recursos.
--Linux es liviano y por lo tanto una computadora con pocas características funciona eficientemente.
--La documentación para aprender de forma autodidacta existe en grandes proporciones.
+El código de los programas es libre.
+La PC utiliza mejor sus recursos.
+Linux es liviano y por lo tanto una computadora con pocas características funciona eficientemente.
+La documentación para aprender de forma autodidacta existe en grandes proporciones.
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=hpWQNfei6kc
 " target="_blank"><img src="http://img.youtube.com/vi/hpWQNfei6kc/0.jpg" 
