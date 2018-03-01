@@ -8,9 +8,9 @@
 |------|---------------|-------------|----------|--------------|
 | 1    | 😴  | 😴         | 😴      | 😴           |
 | 2    | 😴  | 😴         | 😴      | 😴           |
-| 3    | Malware  |Nava Hernandez, Nieto Gutierrez, Balcazar Gracia, Perez Quiroz          | https://github.com/PFLC/JugandoConGit/wiki/Malware      | 😴           |
+| 3    | Malware  |Naca Hernandez, Nieto Gutierrez, Balcazar Gracia, Perez Quiroz          | https://github.com/PFLC/JugandoConGit/wiki/Malware      | 😴           |
 | 4    | 😴  | 😴         | 😴      | 😴           |
-| 5    |Tipos de Virus  | -Sandy Rivas Medina   -Mojica Vidal Jonathan   -Mora Espinoza Michelle  |      | 😴           |
+| 5    |Tipos de Virus  | -Sandy Rivas Medina   -Mojica Vidal Jonathan   -Mora Espinosa Michelle  |      | 😴           |
 | 6    | 😴  | 😴         | 😴      | 😴           |
 | 7    | 😴  | 😴         | 😴      | 😴           |
 | 8    | 😴  | 😴         | 😴      | 😴           |
