@@ -1,5 +1,5 @@
-###Lenguajes de programación ###
-##Que es?##
+### Lenguajes de programación ###
+## Que es? ##
 
 Según la definición teórica, como lenguaje se entiende a un sistema de comunicación que posee una determinada estructura, contenido y uso. La programación es, en el vocabulario propio de la informática, el procedimiento de escritura del código fuente de un software. De esta manera, puede decirse que la programación le indica al programa informático qué acción tiene que llevar a cabo y cuál es el modo de concretarla.
 
