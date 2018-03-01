@@ -8,8 +8,15 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 ## Windows
 Microsoft Windows es el nombre de una familia de distribuciones de software para PC, smartphone, servidores y sistemas empotrados, desarrollados y vendidos por Microsoft y disponibles para múltiples arquitecturas, tales como x86 y ARM.Es importante tener en cuenta que los sistemas operativos funcionan tanto en las computadoras como en otros dispositivos electrónicos que usan microprocesadores (teléfonos móviles, reproductores de DVD, etc.). En el caso de Windows, su versión estándar funciona con computadoras, aunque también existe una versión para teléfonos _(Windows Mobile)_.
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=W7c6eXHzPes
-" target="_blank"><img src="http://img.youtube.com/vi/W7c6eXHzPes/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=JM0q1kyw4Ps" target="_blank"><img src="http://img.youtube.com/vi/JM0q1kyw4Ps/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 ## Android
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 ## Linux
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
