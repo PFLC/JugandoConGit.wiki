@@ -17,7 +17,7 @@
 | 9    | 😴  | 😴         | 😴      | 😴           |
 | 10    | 😴  | 😴         | 😴      | 😴           |
 | 11    | 😴  | 😴         | 😴      | 😴           |
-| 12   | 😴  | 😴         | 😴      | 😴           |
+| 12   |  Dispositivos de entrada y salida  |- Maria Eugenia Bartolini Paredes - Cinthia Salgado Garcia - Yeizmin Cansino Garcia - Exxon Gonzalez Valenzuela         |      |          |
 | 13    | 😴  | 😴         | 😴      | 😴           |
 
 
