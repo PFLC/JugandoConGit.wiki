@@ -7,9 +7,10 @@
 | Mesa | Tema Wiki     | Integrantes | URL Wiki | Calificación |
 |------|---------------|-------------|----------|--------------|
 | 1    | Sistemas operativos  | Figueroa, Alcantara, Enriquez, Enriquez Fitta   | 😴         | 😴      | 😴           |
-| 2    | Lenguajes de programación  | Arturo Martinez Gonzalez, Ricardo Laurean Martinez, Ricardo Valadez Leal| https://github.com/PFLC/JugandoConGit/wiki/Lenguajes-de-programaci%C3%B3n.   | 😴           |
+| 2    | Lenguajes de programación  | Arturo Martinez Gonzalez, Ricardo Laurean Martinez, Ricardo Valadez Leal
+  | https://github.com/PFLC/JugandoConGit/wiki/Lenguajes-de-programaci%C3%B3n.   | 😴           |
 | 3    | Malware  |Nava Hernandez, Nieto Gutierrez, Balcazar Gracia, Perez Quiroz          | https://github.com/PFLC/JugandoConGit/wiki/Malware      | 😴           |
-| 4    |Sistemas Informaticos |-Ramirez Flores Abril         | 😴      | 😴           |
+| 4    |Sistemas Informaticos |-Ramirez Flores Abril -Ibarra Saucedo Karla        | 😴      | 😴           |
 | 5    |Tipos de Virus  | -Sandy Rivas Medina   -Mojica Vidal Jonathan   -Mora Espinosa Michelle  |      | https://github.com/PFLC/JugandoConGit/wiki/Tipos-de-Virus           |
 | 6    | 😴  |OscarVega -KefrenEsparza -MaxGonzalez -DanielGarcia        | https://github.com/PFLC/JugandoConGit.wiki.git   | 😴           |
 | 7    | Bitcoin | Iván Lorenzana, Ricardo Torres, Paul Rivera, Alfonso del Toro      |    https://github.com/PFLC/JugandoConGit/wiki/BItcoin   | 😴           |
