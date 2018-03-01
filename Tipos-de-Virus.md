@@ -1,17 +1,17 @@
-# ¿Qué es un virus?
+## ¿Qué es un virus?
 Un virus informático es un tipo de software nocivo programado con el objetivo de entrar en dispositivos, sin el consentimiento del usuario, para causar daños en los mismos. Generalmente tienen capacidad de replicación, lo que favorece que puedan propagarse de forma fácil y rápida. Algunos virus tienen la única función de replicación y pueden no afectar al sistema de forma grave, sin embargo otros virus pueden causar daños considerados como graves o afectar al rendimiento del dispositivo infectado.
 
 Los virus informáticos no son inofensivos y, por este motivo, no pueden dejarse en el sistema sin tomar las medidas requeridas para su eliminación.
 
 Existen muchos tipos de virus, veamos a continuación los más importantes:
 
-# VIRUS RESIDENTES EN LA MEMORIA
+## VIRUS RESIDENTES EN LA MEMORIA
 
 Estos virus se ocultan en la memoria de acceso aleatorio o memoria RAM y afecta a todos los programas o ficheros que en el momento en el que empiezan a ejecutarse.  Es decir, cuando se ejecuta el programa que contiene el virus, éste se alojará en la memoria RAM hasta que ésta se apague, pero mientras tanto infectará todos los archivos que la memoria RAM vaya cargando.
 
 En algunos casos, el virus desaparece cuando la memoria de acceso aleatorio pierde su contenido, es decir, cuando el pc o dispositivo se apaga o reinicia. No obstante, algunos virus residentes realizan cambios en el sistema para reinstalarse cada vez que se inicia el equipo.
 
-# VIRUS DE SOBREESCRITURA
+## VIRUS DE SOBREESCRITURA
 
 Los virus de sobreescritura son aquellos que borran la información que contienen los ficheros o programas, lo que inutiliza estos ficheros total o parcialmete. Una vez este virus ataca tu dispositivo, reemplazará el contenido de los ficheros que vaya infectando sin cambiar su peso, para que este contenido eliminado sea más difícil de detectar.
 
@@ -19,7 +19,7 @@ Una vez un fichero ha sido infectado, la única solución es borrar el archivo, 
 
 Aunque pueda parecer lo contrario, la detección de este tipo de virus es muy sencilla, dado que inutilizan los programas y éstos, como es lógico, dejan de funcionar.
 
-# VIRUS DE ACCIÓN DIRECTA
+## VIRUS DE ACCIÓN DIRECTA
 
 Son archivos de procesamiento por lotes que se aloja en el directorio raíz de los equipos informáticos. Los virus de acción directa cargan determinadas operaciones cuando el pc se pone en marcha e iniciará un proceso en el que seleccionará e infectará todos los archivos que encuentren en su camino.
 
@@ -29,11 +29,11 @@ Tienen la capacidad de infectar dispositivos externos que se encuentren conectad
 
 Cada vez que se ejecutan, pueden instalarse en una ubicación diferente con el objetivo de infectar archivos diferentes, aunque lo más común es que se encuentre en el directorio raíz.
 
-# VIRUS DE SECTOR DE ARRANQUE
+## VIRUS DE SECTOR DE ARRANQUE
 
 Este virus afecta a una parte del disco duro conocida como sector de arranque y es, en esta parte, donde se encuentra la información que hace que sea posible poner en marcha el ordenador desde el disco.
 
-# VIRUS FAT
+## VIRUS FAT
 
 Los virus fat atacan a la tabla de asignación de archivos, conocida más comunmente como FAT por sus siglas en inglés. Esta tabla la suelen emplear muchos productos de Microsoft y se utiliza para acceder a la información que se almacena en un equipo o dispositivo.
 
@@ -41,14 +41,14 @@ Este tipo de virus puede ser realmente nocivo, pues puede impedir el acceso a de
 
 Los daños generados por los virus FAT, pueden llegar a suponer la pérdida de información tanto de pequeños archivos como de grandes directorios.
 
-# MACRO VIRUS O VIRUS DE MACRO
+## MACRO VIRUS O VIRUS DE MACRO
 
 Los macro virus son aquellos que cambian, modifican o sustituyen una macro. Las macros son conjuntos de comandos que utilizan los programas para realizar funciones sencillas, como por ejemplo, abrir un documento. Es decir el programa emplea una macro, o un conjunto de pasos para abrir ese documento.
 Esos pasos sería los que el macro virus sustituye o elimina, haciendo imposible que se realice la acción concreta, como sería abrir el documento.
 
 En resumen, estos mini programas destruyen una serie de acciones que se ha automatizado para que se ejecute como si fuese una sola acción.
 
-# VIRUS POLIMÓRFICO
+## VIRUS POLIMÓRFICO
 
 Estos virus son aquellos que tienen la capacidad de mutarse a sí mismos a través de un motor polimórfico, consiguiendo mantener aún así su algoritmo intacto.
 
@@ -58,32 +58,32 @@ Es decir, los mecanismos polimórficos serían realmente mecanismos de camuflaje
 
 El funcionamiento del virus polimórfico: Se ocultan en un archivo y luego se cargan en la memoria Ram cuando dicho archivo es ejecutado. Entonces, cuando van a infectar otro archivo, modifican la copia para que no se vean ante el antivirus como dos archivos idénticos. Por este motivo, al buscador le costará identificar todos los virus, puesto que difieren entre sí.
 
-# VIRUS DEL TIPO DE SECUENCIAS DE COMANDOS WEB
+## VIRUS DEL TIPO DE SECUENCIAS DE COMANDOS WEB
 
 Muchas páginas web se componen de código que se emplea para crear la estructura de la misma, código que puede estar escrito en lenguajes de programación como HTML, CSS o Javascript. Este código puede ser aprovechado por ciertos tipos de virus informáticos para infectar los dispositivos de las personas que acceden a esa página web.
 
-# CLASIFICACIÓN DE VIRUS INFORMÁTICOS EN FUNCIÓN DEL DAÑO QUE GENERAN
+## CLASIFICACIÓN DE VIRUS INFORMÁTICOS EN FUNCIÓN DEL DAÑO QUE GENERAN
 En función del daño que ocasionan a los diferentes ordenadores o dispositivos, existen los siguientes tipos de virus:
 
-# GUSANO INFORMÁTICO (WORM)
+## GUSANO INFORMÁTICO (WORM)
 
 Son malware que se alojan en la memoria del ordenador y se replican sin que el usuario sea consciente de ello. Uno de los problemas generados por este virus es que consumen bastantes recursos del pc o de internet, lo que provoca que tanto el rendimiento del sistema baje mucho o que la velocidad de internet caiga a sus mínimos.
 
-# TROYANO O CABALLO DE TROYA
+## TROYANO O CABALLO DE TROYA
 
 Estos virus se esconden en programas legítimos y, una vez que los iniciamos, se ejecutan generando indefensión al equipo. Es decir, afectan a la seguridad del pc, pudiendo dejarlo totalmente indefenso. Aunque el problema de este tipo de virus es que pueden recabar información y enviarla a otros dispositivos. Por ejemplo, pueden recabar contraseñas y enviarlas a otros ordenadores, lo que supone un grave peligro para el usuario.
 
-# BOMBAS LÓGICAS O TEMPORALES
+## BOMBAS LÓGICAS O TEMPORALES
 
 Son virus que solo se activan a través de ciertos hechos preestablecidos, como por ejemplo una determinada combinación de letras o una fecha exacta. En el caso de que estas combinaciones de teclas no se den, el virus permanecería oculto en el sistema.
 
-# HOAX O BULOS
+## HOAX O BULOS
 
 Los hoax no son virus propiamente dichos y no tienen la capacidad de replicación. Son generalmente emails con información falsa que incentiva a que los usuarios reenvíen estos correos a todos sus contactos. Suelen hablar de temas variados, como desapariciones personales, cuentos o las famosas cadenas de correos.
 
 Tienen como objetivo sobrecargar el flujo de la información o el sistema o plataforma de correo. Sin embargo, los hoax o bulos están ciertamente en desuso.
 
-# VIRUS DE ENLACE
+## VIRUS DE ENLACE
 
 Estos virus cambian simplemente el enlace de los accesos directos de los programas que infectan para que resulte imposible acceder a éstos programas.
 
