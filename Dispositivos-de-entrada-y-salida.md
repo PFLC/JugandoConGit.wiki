@@ -20,3 +20,19 @@ Es un transductor electroacústico (dispositivo que transforma la electricidad e
 # WebCam
 ![](https://www.definicionabc.com/wp-content/uploads/c%C3%A1mara-web.jpg)
 Es una pequeña cámara digitalconectada a una computadora, la cual puede capturar imágenes y transmitirlas a través de Internet, ya sea a una página web o a otra u otras computadoras de forma privada.
+
+
+### ¿Que son los dispositivos de salida?
+
+Los dispositivos de salida son aquellos que reciben información de la computadora, su función es eminentemente receptora y por ende están imposibilitados para enviar información. Entre los dispositivos de salida más conocidos están: la impresora (matriz, cadena, margarita, láser o de chorro de tinta), el delineador (plotter), la grabadora de cinta magnética o de discos magnéticos y la pantalla o monitor.
+
+## Estos son unos ejemplos
+
+# Monitor: 
+Dispositivo de salida más común de las computadoras con el que los usuarios ven la información en pantalla. Recibe también los nombres de CRT, pantalla o terminal. En computación se distingue entre el “monitor”, que incluye todo el aparato que produce las imágenes, y la “pantalla”, que es sólo el área donde vemos las imágenes.
+
+# Impresora: 
+Es el periférico que el ordenador utiliza para presentar información impresa en papel.
+
+# Parlantes: 
+Cada vez las usa más la computadora para el manejo de sonidos, para la cual se utiliza como salida algún tipo de bocinas. Algunas bocinas son de mesas, similares a la de cualquier aparato de sonidos y otras son portátiles (audífonos). 
