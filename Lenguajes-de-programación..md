@@ -7,11 +7,11 @@ Lenguaje de programación
 Con estas nociones en claro, podemos afirmar que un lenguaje de programación es aquella estructura que, con una cierta base sintáctica y semántica, imparte distintas instrucciones a un programa de computadora.
 
 ## Lenguajes mas comunes ##
-# 1. # 
-Java: es un lenguaje orientado a objetos, de propósito general, concurrente y multiplataforma. La idea es que una aplicación no tiene que ser recompilada cada vez que se lleve a un sistema, debido al soporte que ofrece la plataforma que se instala.
+# 1. # #Java#
+Es un lenguaje orientado a objetos, de propósito general, concurrente y multiplataforma. La idea es que una aplicación no tiene que ser recopilada cada vez que se lleve a un sistema, debido al soporte que ofrece la plataforma que se instala.
 
-# 2 #
-C: está orientado a la implementación de sistemas operativos de tipo UNIX. Es multiplataforma y altamente apreciado por la eficiencia del código que genera. También se usa bastante para realizar interfaces a dispositivos de hardware y sistemas embebidos.
+# 2 # #C:# 
+Está orientado a la implementación de sistemas operativos de tipo UNIX. Es multiplataforma y altamente apreciado por la eficiencia del código que genera. También se usa bastante para realizar interfaces a dispositivos de hardware y sistemas embebidos.
 
 # 3 # 
 C++: está basado en lenguaje C y extiende sus aplicaciones debido a que incluye mecanismos para trabajar con objetos.
