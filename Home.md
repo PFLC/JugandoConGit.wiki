@@ -15,9 +15,9 @@
 | 7    | Bitcoin | Iván Lorenzana, Ricardo Torres, Paul Rivera, Alfonso del Toro      |    https://github.com/PFLC/JugandoConGit/wiki/BItcoin   | 😴           |
 | 8    | 😴  | 😴         | 😴      | 😴           |
 | 9    | 😴  | 😴         | 😴      | 😴           |
-| 10    | sistemas  | -Perez Muños Ariel Alejandro -Rios Navarrete Ramiro -Peraza Rodriguez Alexis Joan -Barajas Castellanos Estefani Edith        | 😴      | 😴           |
+| 10    | 😴  | 😴         | 😴      | 😴           |
 | 11    | 😴  | 😴         | 😴      | 😴           |
-| 12   |  Dispositivos de entrada y salida  |- Maria Eugenia Bartolini Paredes - Cinthia Salgado Garcia - Yeizmin Cansino Garcia - Exxon Gonzalez Valenzuela         |      |          |
+| 12   |  Dispositivos de entrada y salida  |- Maria Eugenia Bartolini Paredes - Cinthia Salgado Garcia - Yeizmin Cansino Garcia - Exxon Gonzalez Valenzuela         |    https://github.com/PFLC/JugandoConGit/wiki/Dispositivos-de-entrada-y-salida  |          |
 | 13    | 😴  | 😴         | 😴      | 😴           |
 
 
